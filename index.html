@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Standard Model</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="particleInfo_fetch_api.js" defer></script>
+    <script src="fav_particle_handling.js" defer></script>
+</head>
+<body>
+    <main>
+        <!-- Info Session -->
+        <h1>The Standard Model</h1>
+        <p>The Standard Model is the theory describing the fundamental particles and their interactions. More specifically, 
+            it describes the electromagnetic, weak, and strong nuclear interactions, which mediate the dynamics of the known elementary particles.
+        </p>
+        <p> It took more than half-a-century to develop the current Standard Model. Though it has been remarkably successful in predicting the behavior of subatomic particles, it does not include gravity and leaves several questions unanswered.
+            It doesn't provide explanations for the nature of dark matter and dark energy, nor does it explain the matter-antimatter asymmetry in the universe. So, its mere existence is a proof how little we know about the universe.
+        </p>
+        <figure> 
+            <img src="stand_model_particle_physics.jpg" alt="Standard Model Diagram">
+            <figcaption><strong>Image</strong>: The Fundamental Particles of the Standard Model <em>(Source: Wikipedia)</em></figcaption>
+        </figure>
+        <section id="fermions">
+            <h2>Fermions</h2>
+            <p>Fermions are the fundamental particles that make up matter. They are divided into quarks and leptons.
+                Up and down quarks are the main constituents of protons and neutrons, while the electron is a lepton. Together, these particles make up the atoms in everyday matter.
+                The main difference between quarks and leptons is that quarks experience the strong nuclear force, while leptons do not.
+            </p>
+
+            <h3>Quarks</h3>
+            <button type="button" class="particle-btn">Up quark</button>
+            <button type="button" class="particle-btn">Down quark</button>
+            <button type="button" class="particle-btn">Charm quark</button>
+            <button type="button" class="particle-btn">Strange quark</button>
+            <button type="button" class="particle-btn">Top quark</button>
+            <button type="button" class="particle-btn">Bottom quark</button>
+
+            <h3>Leptons</h3>
+            <button type="button" class="particle-btn">Electron</button>
+            <button type="button" class="particle-btn">Muon</button>
+            <button type="button" class="particle-btn">Tau</button>
+            <button type="button" class="particle-btn">Electron neutrino</button>
+            <button type="button" class="particle-btn">Muon neutrino</button>
+            <button type="button" class="particle-btn">Tau neutrino</button>
+
+            <div class="particle-info"></div>
+        </section>
+
+        <section id="bosons">
+            <h2>Bosons</h2>
+            <p>Bosons are the fundamental particles that mediate the forces between fermions. They are divided into two categories: gauge bosons and the Higgs boson.
+                Gauge bosons are associated with the fundamental interactions. The photon mediates the electromagnetic interaction, 
+                gluons mediate the strong interaction, and the W and Z bosons mediate the weak interaction. 
+                The Higgs boson is a particle associated with the Higgs field, which gives mass to many elementary particles.
+            </p>
+            <button type="button" class="particle-btn">Photon</button>
+            <button type="button" class="particle-btn">Gluon</button>
+            <button type="button" class="particle-btn">W and Z bosons</button>
+            <button type="button" class="particle-btn">Higgs boson</button>
+
+            <div class="particle-info"></div>
+        </section>
+
+        <!-- Favorite Particle section -->
+        <section id="favorites">
+            <h2>Which particles are your favorites?</h2>
+            <form action="/favorites" method="post">
+                <label for="fav-particles">Choose a particle</label>
+                <select id="fav-particles" name="particle" required>
+                    <option value="">Select a particle</option>
+                    <option>Up quark</option>
+                    <option>Down quark</option>
+                    <option>Charm quark</option>
+                    <option>Strange quark</option>
+                    <option>Top quark</option>
+                    <option>Bottom quark</option>
+                    <option>Electron</option>
+                    <option>Muon</option>
+                    <option>Tau</option>
+                    <option>Electron neutrino</option>
+                    <option>Muon neutrino</option>
+                    <option>Tau neutrino</option>
+                    <option>Photon</option>
+                    <option>Gluon</option>
+                    <option>W and Z bosons</option>
+                    <option>Higgs boson</option>
+                </select>
+                <button type="submit">Save Favorite</button>
+            </form>
+            <h3>Saved Particles</h3>
+            <ul id="saved-particles"></ul>
+        </section>
+    </main>
+</body>
+</html>

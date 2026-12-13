@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+body {
+    background-color: white;
+    font-size: 18px;
+    font-family: 'Roboto', sans-serif;
+}
+
+h1,
+figure {
+    text-align: center;
+}
+
+figure img {
+    max-width: 100%;
+    height: auto;
+}
+fieldset {
+    margin-top: 10px;
+}
+fieldset legend {
+    font-weight: bold;
+    color: red;
+}
